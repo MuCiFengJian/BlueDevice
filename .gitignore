@@ -4,5 +4,6 @@ BlueDevice_*.txt
 shot_*.png
 BlueDevice.toml
 
-# 打包备份
+# 打包备份（保留发布用压缩包）
 *.zip
+!BlueDevice.zip
