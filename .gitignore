@@ -1,0 +1,8 @@
+# 运行产物 / 诊断输出
+*.log
+BlueDevice_*.txt
+shot_*.png
+BlueDevice.toml
+
+# 打包备份
+*.zip
